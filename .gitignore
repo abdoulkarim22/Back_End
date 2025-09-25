@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Dossier de build TypeScript
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environnement
+.env
+
+# MacOS
+.DS_Store
+
+# IDE (VSCode)
+.vscode/
